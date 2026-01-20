@@ -1,6 +1,50 @@
 # Spring Boot Code Examples
 
+This repository contains a collection of code examples and tutorials for Spring Boot, covering various topics from basics to advanced features, including REST services, database integration, security, and full-stack development with React.
+
 All code examples for our website http://www.springboottutorial.com
+
+## Projects
+
+### Basics and Configuration
+*   **[spring-boot-tutorial-basics](spring-boot-tutorial-basics)**: Basic Spring Boot application tutorial.
+*   **[spring-boot-tutorial-basics-configuration](spring-boot-tutorial-basics-configuration)**: Configuration basics in Spring Boot.
+*   **[spring-boot-kotlin-basics-configuration](spring-boot-kotlin-basics-configuration)**: Spring Boot configuration examples using Kotlin.
+
+### REST Services
+*   **[spring-boot-rest-services](spring-boot-rest-services)**: Introduction to building REST services with Spring Boot.
+*   **[spring-boot-2-rest-service-basic](spring-boot-2-rest-service-basic)**: Basic Spring Boot 2 REST service.
+*   **[spring-boot-2-rest-service-content-negotiation](spring-boot-2-rest-service-content-negotiation)**: REST service with Content Negotiation (XML/JSON).
+*   **[spring-boot-2-rest-service-exception-handling](spring-boot-2-rest-service-exception-handling)**: Exception handling in REST services.
+*   **[spring-boot-2-rest-service-filtering](spring-boot-2-rest-service-filtering)**: Static and dynamic filtering for REST services.
+*   **[spring-boot-2-rest-service-validation](spring-boot-2-rest-service-validation)**: Data validation in REST services.
+*   **[spring-boot-2-rest-service-versioning](spring-boot-2-rest-service-versioning)**: API versioning for REST services.
+*   **[spring-boot-2-rest-service-with-hateoas](spring-boot-2-rest-service-with-hateoas)**: HATEOAS implementation in REST services.
+*   **[spring-boot-2-rest-service-with-swagger](spring-boot-2-rest-service-with-swagger)**: Swagger documentation for REST services.
+*   **[spring-boot-rest-services-with-unit-and-integration-tests](spring-boot-rest-services-with-unit-and-integration-tests)**: REST services with Unit and Integration tests.
+
+### Database Integration (JDBC, JPA, Hibernate, MyBatis)
+*   **[spring-boot-2-jdbc-with-h2](spring-boot-2-jdbc-with-h2)**: Spring Boot 2 with JDBC and H2 in-memory database.
+*   **[spring-boot-2-jpa-spring-data-rest](spring-boot-2-jpa-spring-data-rest)**: Spring Boot 2 with Spring Data REST.
+*   **[spring-boot-2-jpa-with-hibernate-and-h2](spring-boot-2-jpa-with-hibernate-and-h2)**: Spring Boot 2 with JPA, Hibernate, and H2.
+*   **[spring-boot-2-myBatis-with-h2](spring-boot-2-myBatis-with-h2)**: Spring Boot 2 with MyBatis and H2.
+
+### Web Applications
+*   **[spring-boot-web-application](spring-boot-web-application)**: Simple Web Application with Spring Boot.
+*   **[spring-boot-web-application-bootstrap-jquery](spring-boot-web-application-bootstrap-jquery)**: Web Application using Bootstrap and jQuery.
+*   **[spring-boot-tutorial-soap-web-services](spring-boot-tutorial-soap-web-services)**: SOAP Web Services with Spring Boot.
+
+### Microservices
+*   **[spring-boot-basic-microservice](spring-boot-basic-microservice)**: Basic Microservice example.
+
+### Full Stack (Spring Boot + React)
+Examples located in `spring-boot-react-examples/`:
+*   **[spring-boot-react-basic-auth-login-logout](spring-boot-react-examples/spring-boot-react-basic-auth-login-logout)**: Full stack app with Basic Authentication.
+*   **[spring-boot-react-cors-cross-origin-csrf](spring-boot-react-examples/spring-boot-react-cors-cross-origin-csrf)**: Handling CORS and CSRF.
+*   **[spring-boot-react-crud-full-stack-with-maven](spring-boot-react-examples/spring-boot-react-crud-full-stack-with-maven)**: CRUD Full Stack Application.
+*   **[spring-boot-react-hello-world-with-routing](spring-boot-react-examples/spring-boot-react-hello-world-with-routing)**: Hello World with React Routing.
+*   **[spring-boot-react-jpa-hibernate-with-h2-full-stack](spring-boot-react-examples/spring-boot-react-jpa-hibernate-with-h2-full-stack)**: Full stack with JPA, Hibernate, and H2.
+*   **[spring-boot-react-jwt-auth-login-logout](spring-boot-react-examples/spring-boot-react-jwt-auth-login-logout)**: Full stack app with JWT Authentication.
 
 ## Keep Learning Every Day
 - **1:** [FOLLOW](https://links.in28minutes.com/lin) Ranga on LinkedIn
