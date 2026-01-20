@@ -1,3 +1,12 @@
+## Master Spring and Spring Boot
+
+Master Spring and Spring Boot (5573 ratings, 36365 students) - [View on Udemy](https://links.in28minutes.com/sb)
+
+[![Image](https://img-c.udemycdn.com/course/480x270/4993276_3452.jpg "Master Spring Boot")](https://links.in28minutes.com/sb)
+
+
+
+
 # Spring Boot Code Examples
 
 This repository contains a collection of code examples and tutorials for Spring Boot, covering various topics from basics to advanced features, including REST services, database integration, security, and full-stack development with React.
@@ -58,7 +67,7 @@ Examples located in `spring-boot-react-examples/`:
 - **6:** [Java Full Stack Roadmap](https://github.com/in28minutes/roadmaps/blob/main/README.md#java-full-stack-roadmap)
 - **7:** [Java Microservices Roadmap](https://github.com/in28minutes/roadmaps/blob/main/README.md#java-microservices-roadmap)
 
-[![Image](https://www.springboottutorial.com/images/Course-clean-code.png "Clean Code with Java: Learn Simple Design, Refactoring & TDD")](https://www.udemy.com/course/java-clean-code-with-refactoring-and-tdd/?referralCode=201A00544D2D754A688F)
+
 
 
 ### Installing Eclipse & Embedded Maven
